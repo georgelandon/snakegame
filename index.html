@@ -9,13 +9,19 @@
   <body>
     <main class="app">
       <section class="panel">
+        <header class="marquee">
+          <p class="eyebrow">A Drive-In Arcade Shocker</p>
+          <h1>Snake of the Orchard</h1>
+          <p class="tagline">Devour the forbidden fruit before the creature consumes itself.</p>
+        </header>
+
         <div class="hud">
           <div>
-            <p class="label">Score</p>
+            <p class="label">Body Count</p>
             <p class="value" id="score">0</p>
           </div>
           <div>
-            <p class="label">State</p>
+            <p class="label">Scene</p>
             <p class="value" id="status">Ready</p>
           </div>
         </div>
@@ -28,18 +34,18 @@
         </div>
 
         <div class="actions">
-          <button id="pause-button" type="button">Pause</button>
-          <button id="restart-button" type="button">Restart</button>
+          <button id="pause-button" type="button">Freeze Frame</button>
+          <button id="restart-button" type="button">Roll Again</button>
         </div>
 
         <div class="controls" aria-label="Touch controls">
-          <button class="control up" data-direction="UP" type="button">Up</button>
-          <button class="control left" data-direction="LEFT" type="button">Left</button>
-          <button class="control down" data-direction="DOWN" type="button">Down</button>
-          <button class="control right" data-direction="RIGHT" type="button">Right</button>
+          <button class="control up" data-direction="UP" type="button">North</button>
+          <button class="control left" data-direction="LEFT" type="button">West</button>
+          <button class="control down" data-direction="DOWN" type="button">South</button>
+          <button class="control right" data-direction="RIGHT" type="button">East</button>
         </div>
 
-        <p class="hint">Use arrow keys or WASD. Press Space to pause or resume.</p>
+        <p class="hint">Use arrow keys or WASD. Press Space to freeze or resume the scene.</p>
       </section>
     </main>
 

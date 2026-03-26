@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="skin" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#2d3414"/>
+      <stop offset="25%" stop-color="#667227"/>
+      <stop offset="55%" stop-color="#b8bb6d"/>
+      <stop offset="100%" stop-color="#3d4218"/>
+    </linearGradient>
+    <radialGradient id="highlight" cx="48%" cy="38%" r="45%">
+      <stop offset="0%" stop-color="#fff5c7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#fff5c7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#090803" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M17 64c0-16 12-30 28-33 10-2 17-2 33-2 14 0 26 11 26 25v20c0 14-12 25-26 25-16 0-23 0-33-2-16-3-28-17-28-33Z" fill="url(#skin)"/>
+    <path d="M34 39c8-8 42-10 54-2 13 8 17 17 17 27-5-7-13-9-26-9-19 0-37 2-50-16Z" fill="url(#highlight)" opacity="0.75"/>
+    <ellipse cx="79" cy="51" rx="8" ry="7" fill="#f9efb4"/>
+    <ellipse cx="79" cy="51" rx="4" ry="4" fill="#120b02"/>
+    <ellipse cx="77" cy="49" rx="1.5" ry="1.5" fill="#fff"/>
+    <ellipse cx="79" cy="77" rx="8" ry="7" fill="#f9efb4"/>
+    <ellipse cx="79" cy="77" rx="4" ry="4" fill="#120b02"/>
+    <ellipse cx="77" cy="75" rx="1.5" ry="1.5" fill="#fff"/>
+    <path d="M98 60c9 1 13 2 13 4s-4 3-13 4" fill="#2b180f"/>
+    <path d="M104 64h13" stroke="#9f161c" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

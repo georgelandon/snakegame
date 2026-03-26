@@ -4,6 +4,7 @@ import {
   stepGame,
   togglePause
 } from "./src/game.js";
+import { describeSnakeSegment } from "./src/render.js";
 
 const TICK_MS = 140;
 
@@ -39,14 +40,24 @@ function render() {
 
   for (const cell of cells) {
     cell.className = "cell";
+    cell.style.removeProperty("--rotation");
   }
 
-  for (const segment of state.snake) {
-    cells[cellIndex(segment)]?.classList.add("snake");
-  }
+  state.snake.forEach((segment, index) => {
+    const cell = cells[cellIndex(segment)];
+    const description = describeSnakeSegment(state.snake, index);
+
+    if (!cell || !description) {
+      return;
+    }
+
+    cell.classList.add("occupied", description.sprite);
+    cell.style.setProperty("--rotation", `${description.rotation}deg`);
+  });
 
   if (state.food) {
-    cells[cellIndex(state.food)]?.classList.add("food");
+    const foodCell = cells[cellIndex(state.food)];
+    foodCell?.classList.add("occupied", "apple");
   }
 
   scoreElement.textContent = String(state.score);

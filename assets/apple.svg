@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="appleSkin" cx="40%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffd0b0"/>
+      <stop offset="18%" stop-color="#ff8d6b"/>
+      <stop offset="58%" stop-color="#c51c1f"/>
+      <stop offset="100%" stop-color="#5b0608"/>
+    </radialGradient>
+    <radialGradient id="shine" cx="30%" cy="25%" r="30%">
+      <stop offset="0%" stop-color="#fff6dd" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fff6dd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5e3513"/>
+      <stop offset="100%" stop-color="#201106"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#325918"/>
+      <stop offset="100%" stop-color="#95b85c"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#140000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M61 28c-11-7-28 0-33 13-4 11 1 18 1 18S14 68 18 87c6 27 27 32 46 32s40-5 46-32c4-19-11-28-11-28s5-7 1-18c-5-13-22-20-33-13-5 3-8 7-3 9 13 5 22 17 22 30 0 9-8 13-22 13S42 76 42 67c0-13 9-25 22-30 5-2 2-6-3-9Z" fill="url(#appleSkin)"/>
+    <ellipse cx="47" cy="48" rx="20" ry="14" fill="url(#shine)"/>
+    <path d="M67 26c0-10 5-17 12-19 2 11-3 21-12 24Z" fill="url(#leaf)"/>
+    <path d="M63 34c-3-13 0-26 9-34 7 10 8 25 2 36Z" fill="url(#stem)"/>
+  </g>
+</svg>
